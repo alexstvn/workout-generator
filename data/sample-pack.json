@@ -1,0 +1,55 @@
+{
+  "customExercises": [
+    {
+      "id": "banded-side-walk",
+      "name": "Banded side walk",
+      "cat": "lower",
+      "pattern": "glute",
+      "pos": "standing",
+      "equip": "bodyweight",
+      "loc": ["home", "gym"],
+      "type": "reps",
+      "reps": "12 /side",
+      "cue": "Band above the knees, stay low, small steps."
+    },
+    {
+      "id": "plank-up-downs",
+      "name": "Plank up-downs",
+      "cat": "abs",
+      "pattern": "stability",
+      "pos": "tabletop",
+      "equip": "bodyweight",
+      "loc": ["home", "gym"],
+      "type": "hold",
+      "secs": 30
+    }
+  ],
+  "presets": [
+    {
+      "id": "pack-booty-burner",
+      "name": "Booty Burner (sample pack)",
+      "loc": "home",
+      "focus": "lower",
+      "minutes": 20,
+      "format": "timed",
+      "work": 40,
+      "rest": 20,
+      "blocks": [
+        {
+          "kind": "main",
+          "items": [
+            { "exId": "banded-side-walk", "block": "main", "mode": "time", "sets": 3, "work": 40, "rest": 20 },
+            { "exId": "glute-bridge", "block": "main", "mode": "time", "sets": 3, "work": 40, "rest": 20 },
+            { "exId": "donkey-kicks", "block": "main", "mode": "time", "sets": 2, "work": 30, "rest": 15 }
+          ]
+        },
+        {
+          "kind": "core",
+          "items": [
+            { "exId": "plank-up-downs", "block": "core", "mode": "time", "sets": 3, "work": 30, "rest": 15 }
+          ]
+        }
+      ]
+    }
+  ]
+}

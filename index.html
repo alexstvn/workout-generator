@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rep Quest</title>
+  <meta name="description" content="Workout generator and tracker for home (dumbbells) and gym.">
+  <meta name="theme-color" content="#fff7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1624" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Rep Quest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Rep<span>Quest</span> <small>✦</small></div>
+  </header>
+  <nav id="tabs" class="tabs" aria-label="Main"></nav>
+  <main id="view"></main>
+
+  <div id="resume" hidden></div>
+  <div id="restbar" hidden></div>
+  <div id="player" hidden></div>
+  <div id="modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/exercises.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
