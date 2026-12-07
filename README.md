@@ -1,3 +1,5 @@
+This was made mostly with Claude - I just wanted a free / more personalized workout tool to use.
+
 # Rep Quest ✦
 
 A workout generator and tracker for **home (dumbbells)** and **the gym (machines)**. It's one static web page with no build step, no accounts and no server. It works on your phone and laptop, and keeps working offline once loaded.
